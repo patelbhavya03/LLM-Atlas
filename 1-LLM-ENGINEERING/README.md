@@ -140,10 +140,8 @@ flowchart TD
 
 ---
 
-## 📄 Foundational Research Papers
 
-| Paper | Year | Area | Link |
-|---|---:|---|---|
+## 📚 The 8 Essential Research Papers
 
 1. [Attention Is All You Need](https://arxiv.org/abs/1706.03762) ⭐ — Transformer Architecture
 2. [GPT-1: Improving Language Understanding by Generative Pre-Training](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf) ⭐ — Generative Pretraining
@@ -153,6 +151,7 @@ flowchart TD
 6. [Understanding Deep Learning Requires Rethinking Generalization](https://arxiv.org/abs/1611.03530) — Generalization
 7. [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) — Model Size, Data and Compute
 8. [Training Language Models to Follow Instructions with Human Feedback](https://arxiv.org/abs/2203.02155) — Instruction Following and RLHF
+
 
 
 See the [Research Papers Directory](./RESEARCH-PAPERS/README.md) for reading notes and additional papers.

@@ -144,15 +144,16 @@ flowchart TD
 
 | Paper | Year | Area | Link |
 |---|---:|---|---|
-| Attention Is All You Need | 2017 | Transformers | [Paper](https://arxiv.org/abs/1706.03762) |
-| BERT: Pre-training of Deep Bidirectional Transformers | 2018 | Pretraining | [Paper](https://arxiv.org/abs/1810.04805) |
-| Language Models are Few-Shot Learners | 2020 | Scaling / GPT-3 | [Paper](https://arxiv.org/abs/2005.14165) |
-| Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks | 2020 | RAG | [Paper](https://arxiv.org/abs/2005.11401) |
-| LoRA: Low-Rank Adaptation of Large Language Models | 2021 | Fine-tuning | [Paper](https://arxiv.org/abs/2106.09685) |
-| Training language models to follow instructions with human feedback | 2022 | RLHF | [Paper](https://arxiv.org/abs/2203.02155) |
-| Direct Preference Optimization | 2023 | Alignment | [Paper](https://arxiv.org/abs/2305.18290) |
-| DeepSeekMath | 2024 | Reasoning / GRPO | [Paper](https://arxiv.org/abs/2402.03300) |
-| DeepSeek-R1 | 2025 | Reasoning models | [Paper](https://arxiv.org/abs/2501.12948) |
+
+1. [Attention Is All You Need](https://arxiv.org/abs/1706.03762) ⭐ — Transformer Architecture
+2. [GPT-1: Improving Language Understanding by Generative Pre-Training](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf) ⭐ — Generative Pretraining
+3. [GPT-2: Language Models are Unsupervised Multitask Learners](https://d4mucfpksywv.cloudfront.net/better-language-models/language-models.pdf) ⭐ — Language Modeling and Task Transfer
+4. [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980) — Optimizer
+5. [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) — Residual Connections
+6. [Understanding Deep Learning Requires Rethinking Generalization](https://arxiv.org/abs/1611.03530) — Generalization
+7. [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) — Model Size, Data and Compute
+8. [Training Language Models to Follow Instructions with Human Feedback](https://arxiv.org/abs/2203.02155) — Instruction Following and RLHF
+
 
 See the [Research Papers Directory](./RESEARCH-PAPERS/README.md) for reading notes and additional papers.
 

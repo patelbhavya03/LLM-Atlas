@@ -1,4 +1,4 @@
-# 🧠 Large Language Models & LLM Engineering (2026 Edition)
+# 🧠 Large Language Models & LLM Engineering (2027 Edition)
 
 [⬅️ Return to Main Directory](../README.md)
 
